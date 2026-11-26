@@ -1,7 +1,7 @@
-76572dce6e32c6df9c73ad575de6cb71 *DESCRIPTION
+05368e25641ce7b8171aee64bdb03852 *DESCRIPTION
 68b3e36e61d3256e2ade81c1526bc0e2 *NAMESPACE
 6bf721ddc2e28fc53566bde9969c995d *R/ApplyStatisticalTests.R
-5c669509a7303e139b32d1b1b275f4ff *R/ApplyStatisticalTestsSingleVar.R
+466ebab02e9fab52e92ea4b586024402 *R/ApplyStatisticalTestsSingleVar.R
 27fe26bba4b76887464b2e98593e07d5 *R/CalculateFuzzyMeasures.R
 3a04e2816713eedce57b488df1c61447 *R/CalculateFuzzyMeasuresSingleVar.R
 8453029b9041e5dc69538005b6d52ae8 *R/CalculateSE.R
@@ -29,10 +29,10 @@ adafa60b847feab5576812b2ab078ef0 *R/methodNames.R
 34445abd51ade79344ff96f11a68cba9 *R/summary.metComp.R
 955acbca61d45dd515f6f19805824e01 *R/utils.R
 c43d151fd10082c8a8b8846d3cecb22c *README.md
-28cbc8a2b21a160dd01eea8783a5d9f2 *build/vignette.rds
+f1e33ccbffaf39fda3dfff1dabc56c2a *build/vignette.rds
 810756a67a820ba57d5215192b324505 *inst/CITATION
-651a82c8cc56460ffdee51b809c9c4c5 *inst/doc/amcs26.pdf
-3edec3f604b891f616f6b77e6193e8dd *inst/doc/amcs26.pdf.asis
+b671b712c60aa3e09c0fd0e6230a11c5 *inst/doc/amcs26.pdf
+1b3b7adb99a37c2e27a2e114a9cc8291 *inst/doc/amcs26.pdf.asis
 8331a4322e3d116a68c99f3839f346e4 *man/ApplyStatisticalTests.Rd
 caf4d8e389ffeb0ac7506a8bbc32ea22 *man/CalculateFuzzyMeasures.Rd
 755ad78d58914ec12b1a7acee7f78069 *man/ErrorMatrix.Rd
@@ -85,4 +85,4 @@ c66000f855d149c3e727bef4db0059d3 *tests/testthat/test-FuzzyImputation.R
 da71ffe487623b7f87a108b7060fb8f9 *tests/testthat/test-MethodsComparison.R
 d9d4abe9ae849dca5419f784e921f075 *tests/testthat/test-RemoveNotFuzzy.R
 cbc79f46b0163383ff1df9dafaa142b8 *tests/testthat/test-StatisticalMeasures.R
-3edec3f604b891f616f6b77e6193e8dd *vignettes/amcs26.pdf.asis
+1b3b7adb99a37c2e27a2e114a9cc8291 *vignettes/amcs26.pdf.asis
